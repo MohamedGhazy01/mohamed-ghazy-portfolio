@@ -36,7 +36,7 @@ Edit `src/data/portfolio.ts`:
 - `project.github`, `project.demo`: confirmed public project links; empty values hide links.
 - `project.screenshots`: verified YourGuyInJapan demo screenshots under `public/projects/yourguyinjapan/`; replace only with real screens. The gallery supports keyboard navigation and an accessible modal. Demo data shown in the screenshots is fictional.
 
-The YourGuyInJapan repository and GitHub profile are set to the URLs verified from the project source checkout. `project.demo`, `linkedin`, `resume`, and `siteUrl` remain blank and their controls stay hidden until configured. Skills show whether a technology is used in the showcased project or listed as study use; these labels do not imply proficiency levels.
+The portfolio repository, YourGuyInJapan repository, and GitHub profile use verified URLs. `project.demo`, `linkedin`, `resume`, and `siteUrl` remain blank and their controls stay hidden until configured. Skills show whether a technology is used in the showcased project or listed as study use; these labels do not imply proficiency levels.
 
 The case study separates flows confirmed in the README/source from Stripe test-only and production-unverified features. It describes a shared codebase without assigning ownership. The screenshots and security summary describe a local prototype, not a production service.
 

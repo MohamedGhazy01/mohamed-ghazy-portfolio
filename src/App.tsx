@@ -116,6 +116,12 @@ export default function App() {
           GitHub
         </External>
       )}
+      {portfolio.portfolioRepository && (
+        <External href={portfolio.portfolioRepository}>
+          <Github size={18} />
+          {t.portfolioSource}
+        </External>
+      )}
       {portfolio.linkedin && (
         <External href={portfolio.linkedin}>
           <Linkedin size={18} />

@@ -5,7 +5,7 @@ export const portfolio = {
   schoolName: "東京立川情報ITクリエイター専門学校",
   email: "Mohamed.nour.ghazy@gmail.com",
   github: "https://github.com/MohamedGhazy01",
-  portfolioRepository: "",
+  portfolioRepository: "https://github.com/MohamedGhazy01/mohamed-ghazy-portfolio",
   linkedin: "",
   resume: "",
   siteUrl: "",
