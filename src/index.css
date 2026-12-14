@@ -1,0 +1,116 @@
+@import "tailwindcss";
+:root {
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    "Noto Sans JP",
+    sans-serif;
+  color: #eeeef5;
+  background: #0b0d14;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --bg: #0b0d14;
+  --surface: #12151f;
+  --surface2: #191c29;
+  --text: #eeeef5;
+  --muted: #a3a5b8;
+  --border: #282b3a;
+  --purple: #b399ff;
+  --accent-bg: #211d36;
+  --header: rgba(11, 13, 20, 0.9);
+}
+:root[data-theme="light"] {
+  color: #1b2032;
+  background: #f7f8fc;
+  --bg: #f7f8fc;
+  --surface: #fff;
+  --surface2: #eff0f7;
+  --text: #1b2032;
+  --muted: #5c6075;
+  --border: #dce0ec;
+  --purple: #6940c4;
+  --accent-bg: #eee7ff;
+  --header: rgba(247, 248, 252, 0.94);
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 105px;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+}
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+}
+button,
+a {
+  touch-action: manipulation;
+}
+button {
+  color: inherit;
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--purple);
+  outline-offset: 5px;
+}
+button {
+  border: 0;
+}
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+p {
+  line-height: 1.85;
+}
+ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+svg {
+  flex-shrink: 0;
+}
+::selection {
+  background: #7754bc;
+  color: #fff;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+main:focus {
+  outline: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

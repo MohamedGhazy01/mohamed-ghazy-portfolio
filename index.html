@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0d14" />
+    <meta
+      name="description"
+      content="東京でIT・AI・データサイエンスを学ぶMohamed Ghazyのポートフォリオ。2027年3月卒業予定のソフトウェア開発者。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mohamed Ghazy | Software Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="東京でIT・AI・データサイエンスを学ぶソフトウェア開発者。2027年3月卒業予定。"
+    />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:site_name" content="Mohamed Ghazy Portfolio" />
+    <meta name="twitter:card" content="summary" />
+    <title>Mohamed Ghazy | Software Developer Portfolio</title>
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("portfolio-theme") === "light"
+            ? "light"
+            : "dark";
+        document.documentElement.lang =
+          localStorage.getItem("portfolio-language") === "en" ? "en" : "ja";
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
