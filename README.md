@@ -2,6 +2,8 @@
 
 A bilingual Japanese/English portfolio built with React, strict TypeScript, Vite, Tailwind CSS, Framer Motion, Lucide React and React Icons. Japanese and dark mode are the defaults. Preferences persist in localStorage, with graceful fallback when storage is blocked.
 
+Live portfolio: **https://mohamed-ghazy-portfolio.vercel.app/**
+
 ## Installation and development
 
 Use a current Node.js release supported by Vite (Node 22.12+ or 24+ recommended).
@@ -32,11 +34,11 @@ Edit `src/data/portfolio.ts`:
 - `email`: public contact email only. Blank displays an honest contact availability note.
 - `github`, `portfolioRepository`, `linkedin`: verified profile/repository URLs. Empty values hide links.
 - `resume`: path to a **reviewed and redacted public PDF**, such as `/resume.pdf`. Put that file in `public/`. Empty values hide download controls. Never commit an unredacted resume.
-- `siteUrl`: final canonical HTTPS origin, e.g. your confirmed domain. Blank omits canonical URL.
+- `siteUrl`: verified canonical HTTPS origin. Keep it in sync with the static canonical and `og:url` tags in `index.html`.
 - `project.github`, `project.demo`: confirmed public project links; empty values hide links.
 - `project.screenshots`: verified YourGuyInJapan demo screenshots under `public/projects/yourguyinjapan/`; replace only with real screens. The gallery supports keyboard navigation and an accessible modal. Demo data shown in the screenshots is fictional.
 
-The portfolio repository, YourGuyInJapan repository, and GitHub profile use verified URLs. `project.demo`, `linkedin`, `resume`, and `siteUrl` remain blank and their controls stay hidden until configured. Skills show whether a technology is used in the showcased project or listed as study use; these labels do not imply proficiency levels.
+The portfolio repository, YourGuyInJapan repository, GitHub profile, and live portfolio use verified URLs. `project.demo`, `linkedin`, and `resume` remain blank and their controls stay hidden until configured. Skills show whether a technology is used in the showcased project or listed as study use; these labels do not imply proficiency levels.
 
 The case study separates flows confirmed in the README/source from Stripe test-only and production-unverified features. It describes a shared codebase without assigning ownership. The screenshots and security summary describe a local prototype, not a production service.
 
@@ -54,9 +56,9 @@ Import the portfolio repository into Vercel, keep the project root at the reposi
 - Output directory: `dist`
 - Install command: `npm ci`
 
-The Vercel Hobby plan is free for personal, non-commercial projects. Confirm that use still fits the current plan terms before connecting a domain. After the final Vercel domain is assigned, set `siteUrl` in `src/data/portfolio.ts` and update the canonical and social-preview URL metadata if you add an approved public preview image. No deployment has been performed.
+The site is deployed on the Vercel Hobby plan at https://mohamed-ghazy-portfolio.vercel.app/. The canonical URL and `og:url` use that verified domain. If the domain changes, update `siteUrl` in `src/data/portfolio.ts` and the static metadata in `index.html`. No custom domain or paid service is required.
 
-Before public site deployment, configure the final domain in `siteUrl`, add an absolute `og:url` in `index.html`, and optionally add an absolute `og:image` URL for a real, approved social preview. Static Japanese Open Graph metadata is included; client-side titles/descriptions switch by language and page. Hash routes share the homepage's initial social preview because crawlers generally do not execute route JavaScript. Use prerendered path-based routes if independent project social previews or full multilingual indexing become requirements.
+Static Japanese Open Graph metadata is included; client-side titles/descriptions switch by language and page. Hash routes share the homepage's initial social preview because crawlers generally do not execute route JavaScript. An `og:image` can be added later if a real, approved social preview is available. Use prerendered path-based routes if independent project social previews or full multilingual indexing become requirements.
 
 ## Accessibility and privacy
 
@@ -64,5 +66,5 @@ Semantic landmarks, labelled navigation controls, visible keyboard focus, skip n
 
 ## Awaiting confirmation
 
-- LinkedIn URL, reviewed/redacted resume, live demo URL and portfolio domain remain unconfigured.
+- LinkedIn URL, reviewed/redacted resume, and YourGuyInJapan live demo URL remain unconfigured.
 - Project screenshots are real local-demo captures with fictional demo data and are included in this public repository.

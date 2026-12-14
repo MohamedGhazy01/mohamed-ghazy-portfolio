@@ -8,7 +8,7 @@ export const portfolio = {
   portfolioRepository: "https://github.com/MohamedGhazy01/mohamed-ghazy-portfolio",
   linkedin: "",
   resume: "",
-  siteUrl: "",
+  siteUrl: "https://mohamed-ghazy-portfolio.vercel.app",
   project: {
     name: "YourGuyInJapan",
     github: "https://github.com/MohamedGhazy01/YourGuyInJapan",

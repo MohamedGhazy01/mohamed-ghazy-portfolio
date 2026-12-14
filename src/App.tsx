@@ -101,11 +101,12 @@ export default function App() {
   }, []);
   useEffect(() => {
     if (portfolio.siteUrl) {
-      const link = document.createElement("link");
-      link.rel = "canonical";
-      link.href = portfolio.siteUrl;
-      document.head.appendChild(link);
-      return () => link.remove();
+      document
+        .querySelector('link[rel="canonical"]')
+        ?.setAttribute("href", portfolio.siteUrl);
+      document
+        .querySelector('meta[property="og:url"]')
+        ?.setAttribute("content", portfolio.siteUrl);
     }
   }, []);
   const social = (
