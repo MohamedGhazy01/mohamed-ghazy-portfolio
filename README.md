@@ -56,7 +56,7 @@ Import the portfolio repository into Vercel, keep the project root at the reposi
 
 The Vercel Hobby plan is free for personal, non-commercial projects. Confirm that use still fits the current plan terms before connecting a domain. After the final Vercel domain is assigned, set `siteUrl` in `src/data/portfolio.ts` and update the canonical and social-preview URL metadata if you add an approved public preview image. No deployment has been performed.
 
-Before public release, configure the final domain in `siteUrl`, add an absolute `og:url` in `index.html`, and optionally add an absolute `og:image` URL for a real, approved social preview. Static Japanese Open Graph metadata is included; client-side titles/descriptions switch by language and page. Hash routes share the homepage's initial social preview because crawlers generally do not execute route JavaScript. Use prerendered path-based routes if independent project social previews or full multilingual indexing become requirements.
+Before public site deployment, configure the final domain in `siteUrl`, add an absolute `og:url` in `index.html`, and optionally add an absolute `og:image` URL for a real, approved social preview. Static Japanese Open Graph metadata is included; client-side titles/descriptions switch by language and page. Hash routes share the homepage's initial social preview because crawlers generally do not execute route JavaScript. Use prerendered path-based routes if independent project social previews or full multilingual indexing become requirements.
 
 ## Accessibility and privacy
 
@@ -65,4 +65,4 @@ Semantic landmarks, labelled navigation controls, visible keyboard focus, skip n
 ## Awaiting confirmation
 
 - LinkedIn URL, reviewed/redacted resume, live demo URL and portfolio domain remain unconfigured.
-- Project screenshots are real local-demo captures with fictional demo data. Confirm approval to publish those captures before public deployment.
+- Project screenshots are real local-demo captures with fictional demo data and are included in this public repository.
